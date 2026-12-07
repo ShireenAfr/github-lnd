@@ -11,3 +11,6 @@ git add . (selects all files to be committed)
 git rm file to unstage
 git commit -m "message" --> for all changes to be committed
 (remember to git add then git commit after making changes in a file)
+git log tells the history of commits made, with the recent most commit shown first/up
+git commit -am "message" --> skips git add step and goes directly to git commit step (bad practice)
+to unstage a file: git restore --staged filename
