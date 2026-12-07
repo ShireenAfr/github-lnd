@@ -6,3 +6,6 @@ local config is for current repo only
 global config is for all repo's made on our laptop
 commit takes a snapshot of our current work
 before commit comes staging area --> choose what changes u want to commit and which ones u dont
+git add filename
+git rm file to unstage
+git commit -m "message" --> for all changes to be committed
