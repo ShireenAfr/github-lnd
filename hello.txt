@@ -14,5 +14,10 @@ git commit -m "message" --> for all changes to be committed
 git log tells the history of commits made, with the recent most commit shown first/up
 git commit -am "message" --> skips git add step and goes directly to git commit step (bad practice)
 to unstage a file: git restore --staged filename
-revert a commit: git reset HEAD~1
+revert a commit: git reset HEAD~1 (doesn't save history)
 git log --oneline (only names the commit messages)
+git reset --soft HEAD~1
+git reset --soft <commit-hash>
+for safe commit undo: (saves history)
+git revert HEAD~1
+git revert <commit-hash>
