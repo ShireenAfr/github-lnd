@@ -16,3 +16,6 @@ git commit -am "message" --> skips git add step and goes directly to git commit 
 to unstage a file: git restore --staged filename
 revert a commit: git reset HEAD~1
 git log --oneline (only names the commit messages)
+git revert --no-edit HEAD (safe method as it saves a history of which commit we reverted)
+to create a branch: git branch branch_name
+to list branches: git branch
