@@ -9,3 +9,4 @@ before commit comes staging area --> choose what changes u want to commit and wh
 git add filename
 git rm file to unstage
 git commit -m "message" --> for all changes to be committed
+(remember to git add then git commit after making changes in a file)
